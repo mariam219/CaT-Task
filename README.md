@@ -50,10 +50,4 @@ I analyzed applicant data to answer key business questions regarding loan approv
 | **Matplotlib** | Basic data visualization |
 | **Seaborn** | Advanced statistical visualization |
 
----
 
-## Visuals
-(Relevant plots and charts from the notebooks can be inserted here)
-
----
-**Author:** [Your Name]
