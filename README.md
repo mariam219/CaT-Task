@@ -1,97 +1,59 @@
-Data Science Tasks: NumPy, Data Cleaning, and Visualization
-This repository contains a set of tasks focusing on Python's core data science libraries: NumPy, Pandas, Matplotlib, and Seaborn.
+# Data Science Portfolio: NumPy and Data Analysis Projects
 
-Task 1: NumPy Fundamentals
-In this task, we explore the core differences between NumPy arrays and Python lists, along with essential array operations.
+This repository contains a set of programming and analytical tasks covering the fundamentals of NumPy, data cleaning processes, and data visualization.
 
-Questions & Answers:
-What is the main difference between a NumPy array and a standard Python list?
+---
 
-NumPy Arrays: Require all elements to be of the same type (homogeneous). They are stored in contiguous memory locations, making them much faster for numerical computations.
+## Tasks and Projects
 
+### 1. NumPy Fundamentals
+In this task, I focused on understanding the core differences and mathematical operations in the NumPy library.
 
-Python Lists: Can contain different data types (heterogeneous) and are less efficient for large-scale mathematical operations.
+* **Difference between NumPy Array and Python List:** I identified that NumPy arrays are homogeneous and stored in contiguous memory, which makes them significantly faster for numerical computations compared to standard Python lists.
+* **Accessing Elements:** I used the syntax `arr[1, 2]` to access the element in the second row and third column of a 2D array.
+* **Axis Parameter:** I demonstrated the use of the axis parameter where `axis=0` applies the operation column-wise and `axis=1` applies it row-wise.
+* **Multiplication Operators:** I distinguished between `*` for element-wise multiplication and `@` for formal matrix multiplication (dot product).
 
-How do you access the element in the second row and third column of a 2D NumPy array?
+---
 
-Using the syntax: arr[1, 2].
+### 2. Data Cleaning
+**Dataset:** `candyhierarchy2017.xlsx`
 
-What is the purpose of the axis parameter?
+I performed a comprehensive cleaning process on a candy survey dataset, which included the following steps:
+* Explored the data and identified the basic structure.
+* Handled missing values (NaNs) and duplicates.
+* Dropped columns with a high percentage of missing data.
+* Renamed columns to follow a proper and consistent naming style.
+* **Handling Missing Values:**
+    * I imputed missing values in the **Age** column using the **Mean**.
+    * I imputed missing values in the **Gender** and **Going Out** columns using the **Mode**.
+* **Visual Results:** I displayed the age distribution after cleaning and identified the top 10 most loved and hated candies.
 
-The axis parameter defines the dimension along which a function (like sum) is applied.
+---
 
+### 3. Data Visualization
+**Dataset:** `Loan Approval Dataset`
 
-axis=0: Operates along the columns (vertical sum).
+I analyzed applicant data to answer key business questions regarding loan approvals:
+* **Income and Age:** I identified the most common income ranges for applicants and analyzed income variability among older applicants (age 60+).
+* **Loan Status:** I compared income differences between approved and rejected applicants across various age groups.
+* **Loan Purpose:** I identified the most frequent loan purposes and determined which categories had the highest approval and rejection rates.
+* **Home Ownership:** I analyzed the relationship between home ownership categories (Mortgage, Rent, Own) and the likelihood of loan approval.
 
+---
 
-axis=1: Operates along the rows (horizontal sum).
+## Tech Stack
+| Library | Usage |
+| :--- | :--- |
+| **NumPy** | Numerical operations and array manipulation |
+| **Pandas** | Data manipulation and cleaning |
+| **Matplotlib** | Basic data visualization |
+| **Seaborn** | Advanced statistical visualization |
 
+---
 
-Example: For arr = [[1, 2], [3, 4]], np.sum(arr, axis=0) results in [4, 6], while np.sum(arr, axis=1) results in [3, 7].
+## Visuals
+(Relevant plots and charts from the notebooks can be inserted here)
 
-* vs @ Operators:
-
-
-*: Performs element-wise multiplication (both arrays must have the same shape).
-
-
-@: Performs standard matrix multiplication (dot product), requiring the number of columns in the first matrix to equal the number of rows in the second.
-
-🍬 Task 2: Data Cleaning (Candy Hierarchy 2017)
-The goal was to clean a messy survey dataset regarding candy preferences.
-
-Dataset: candyhierarchy2017.xlsx
-Steps Performed:
-
-Exploration: Checked for duplicates and handled missing values (NaNs).
-
-
-Column Management: Dropped columns with excessive missing data and renamed others for consistency.
-
-Imputation Strategies:
-
-
-Going Out / Gender: Filled missing values using the Mode.
-
-
-Age: Filled missing values using the Mean.
-
-Visualizations:
-
-Analyzed the age distribution post-cleaning.
-
-Identified and visualized the Top 10 "Loved" and "Hated" candies based on survey responses.
-
-📊 Task 3: Data Visualization (Loan Approval)
-Analysis of applicant demographics and loan characteristics to understand approval patterns.
-
-Dataset: Loan Approval Dataset
-Insights & Analysis:
-Income & Age:
-
-Most applicants fall within a specific lower-to-middle income range.
-
-Analyzed income variability, specifically comparing older applicants (60+) to younger ones.
-
-Identified income disparities between approved and rejected applicants across age groups.
-
-Loan Purpose:
-
-Determined the most frequent loan purposes (e.g., Education, Medical, Venture).
-
-Identified which purposes have the highest approval and rejection rates.
-
-Home Ownership:
-
-Found that Mortgage or Rent categories are often most common among applicants.
-
-Explored the correlation between owning a home with a mortgage and approval likelihood.
-
-🛠️ Tools Used
-Python
-
-NumPy for numerical operations.
-
-Pandas for data manipulation and cleaning.
-
-Matplotlib & Seaborn for data visualization.
+---
+**Author:** [Your Name]
